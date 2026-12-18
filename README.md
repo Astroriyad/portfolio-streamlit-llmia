@@ -3,7 +3,7 @@
 Riyad Mohamed-Ali Toybou, EFREI, Bachelor 3 Data Marketing & IA, 2026-2027.
 Module : LLMs & IA au service du marketing. Professeur : Mano Joseph MATHEW.
 
-- Application en ligne / Live app : https://riyad-portfolio-llmia.streamlit.app
+- Application en ligne / Live app : https://astroriyad-portfolio-streamlit-llmia-exercise-xrrtjn.streamlit.app
 - Code source / Source code : https://github.com/Astroriyad/portfolio-streamlit-llmia
 - En ligne, le chatbot tourne en « Mode sans IA » (pas d'Ollama sur Streamlit Cloud). En local avec Ollama et `gemma3:4b`, il utilise le LLM.
 
